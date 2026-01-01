@@ -1,0 +1,42 @@
+[
+  {
+    "id": "JOB_001",
+    "name": "Software Engineer"
+  },
+  {
+    "id": "JOB_002", 
+    "name": "Product Manager"
+  },
+  {
+    "id": "JOB_003",
+    "name": "Data Analyst"
+  },
+  {
+    "id": "JOB_004",
+    "name": "UX Designer"
+  },
+  {
+    "id": "JOB_005",
+    "name": "DevOps Engineer"
+  },
+  {
+    "id": "JOB_006",
+    "name": "Marketing Specialist"
+  },
+  {
+    "id": "JOB_007",
+    "name": "Sales Representative"
+  },
+  {
+    "id": "JOB_008",
+    "name": "HR Manager"
+  },
+  {
+    "id": "JOB_009",
+    "name": "Financial Analyst"
+  },
+  {
+    "id": "JOB_010",
+    "name": "Customer Support Specialist"
+  }
+]
